@@ -60,9 +60,9 @@ Create a `config.yaml` file:
 
 ```yaml
 github:  
-  - url: "https://github.com/sixban6/singgen"
+  - url: "https://github.com/owner/repo"
     output_dir: "/root"
-mirror_url: "https://ghfast.top"  # Optional GitHub mirror for acceleration
+mirror_url: "https://mirror.example.com"  # Optional GitHub mirror for acceleration
 ```
 
 ### Command Line Tool
